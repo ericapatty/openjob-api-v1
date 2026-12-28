@@ -109,7 +109,7 @@ openjob-api-v1/
 
 ## Pengujian API dengan Postman
 
-repo ini juga berisi Postman Collection dan Postman Environment untuk menguji endpoint API versi 1.
+Repo ini juga berisi Postman Collection dan Postman Environment untuk menguji endpoint API versi 1.
 
 1. Buka Postman.
 2. Import file `[271] OpenJob API Test V1.postman_collection.json`.
